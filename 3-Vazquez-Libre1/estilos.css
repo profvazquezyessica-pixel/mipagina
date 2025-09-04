@@ -1,0 +1,95 @@
+@charset "utf-8";
+/* CSS Document */
+* {margin: 0px;
+	padding: 0px;
+	border:0px;
+	/*selector universal,sirve para quitar todos los margenes, rellenos y bordes predeterminador que tenga cada una de las etiquetas*/
+}
+body {
+    background-color: rgba(247,185,213,0.69);
+    background-image: url(../img/encabezadoo.png);
+    background-repeat: repeat-x;
+}
+h1 {
+    color: rgba(140,74,146,1.00);
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-top: 100px;
+    margin-left: 100px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+h2 {
+    color: rgba(244,149,191,1.00);
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 25px;
+    margin-top: 10px;
+    margin-left: 100px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+h3{
+    color: rgba(140,74,146,1.00);
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 25px;
+    margin-top: 10px;
+    margin-left: 100px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+h4 {
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    margin-top: 10px;
+    margin-left: 100px;
+    margin-bottom: 10px;
+    color: #000000;
+	
+}
+h4 a{
+	color: #000000;
+}
+img {
+    margin-top: 15px;
+    margin-left: 100px;
+    margin-bottom: 15px;
+    border-width: 5px;
+    border-style: double;
+    border-color: rgba(140,74,146,1.00) rgba(240,116,171,1.00);
+    text-align: center;
+}
+p{
+    color: rgba(0,0,0,1.00);
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-left: 100px;
+    margin-bottom: 10px;
+    margin-right: 100px;
+    line-height: 25px;
+    text-align: justify;
+    margin-right: 100px;
+   
+}
+li{
+    color: rgba(0,0,0,1.00);
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 15px;
+    margin-left: 160px;
+    margin-bottom: 15px;
+    list-style-image: url(../img/vi%C3%B1etas.png);
+}
+li a {
+	    color: rgba(0,0,0,1.00);
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+    font-size: 20px;
+}
+hr {
+    border: 2px dashed #7E3E84;
+}
